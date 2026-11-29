@@ -1,6 +1,8 @@
 ## 실습 03
 ### Docker Practice — Nginx 정적 웹페이지 컨테이너
 
+report: [202413123_조이진_웹설13_Docker.pdf](202413123_%EC%A1%B0%EC%9D%B4%EC%A7%84_%EC%9B%B9%EC%84%A413_Docker.pdf)
+
 #### 1. 프로젝트 소개
 
 정적 HTML 페이지를 Nginx 이미지에 넣어 Docker 컨테이너로 실행한 실습 프로젝트입니다. 이 실습에서 확인한 내용은 다음과 같습니다.
@@ -43,7 +45,7 @@
 | `Dockerfile` | `FROM nginx:1.28-alpine`, `COPY index.html /usr/share/nginx/html/index.html` |
 | `.dockerignore` | 빌드할 때 `Dockerfile`과 `index.html`만 포함 |
 | `index.html` | 실습 페이지 (최종 상태는 v2) |
-| `README.txt` | 교수자가 제공한 시작 안내 |
+| `README.txt` | 자료에서 제공한 시작 안내 |
 
 - `FROM`은 Nginx 웹 서버가 들어 있는 기본 이미지를 지정합니다.
 - `COPY`는 빌드할 때 한 번만 실행됩니다. 이때 `index.html`이 이미지 안으로 복사됩니다.
